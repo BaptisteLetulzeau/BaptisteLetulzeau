@@ -1,12 +1,12 @@
 ## Hi there 👋
 
-I'm a french 22yrs old developper located in Montpellier/Perpignan, MSC1 student in Epitech.
+I'm a french 22yrs old developper located in Montpellier/Perpignan, MSC2 student in Epitech.
 
 In constant search of knowledge...
 
 My interests are Artificial Intelligence, optimization et Robotics.
 
-If you want to contact me => baptiste.letulzeau@epitech.eu.
+If you want to contact me => baptisteletulzeau66@gmail.com.
 
 ## Languages
 
